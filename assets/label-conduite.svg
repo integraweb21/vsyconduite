@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" role="img" aria-label="École Conduite Qualité">
+  <rect x="2" y="2" width="216" height="86" rx="12" fill="#fff" stroke="#e6196b" stroke-width="2"/>
+  <circle cx="34" cy="45" r="22" fill="#e6196b"/>
+  <text x="34" y="51" text-anchor="middle" font-family="Poppins,sans-serif" font-size="22" font-weight="800" fill="#fff">★</text>
+  <text x="68" y="38" font-family="Poppins,Inter,sans-serif" font-size="14" font-weight="800" fill="#b8124f">École Conduite</text>
+  <text x="68" y="55" font-family="Poppins,Inter,sans-serif" font-size="14" font-weight="800" fill="#b8124f">Qualité</text>
+  <text x="68" y="74" font-family="Inter,sans-serif" font-size="9" fill="#1f2228" font-weight="600">Label d’État · Sécurité Routière</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" role="img" aria-label="Certifié Qualiopi">
+  <defs>
+    <linearGradient id="qg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1ab8b8"/>
+      <stop offset="1" stop-color="#0f8a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="216" height="86" rx="12" fill="#fff" stroke="#1ab8b8" stroke-width="2"/>
+  <circle cx="34" cy="45" r="22" fill="url(#qg)"/>
+  <path d="M24 46 l7 7 l14 -16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="38" font-family="Poppins,Inter,sans-serif" font-size="18" font-weight="800" fill="#0f8a8a">Qualiopi</text>
+  <text x="68" y="56" font-family="Inter,sans-serif" font-size="9" fill="#1f2228" font-weight="600">CERTIFIÉ — La certification</text>
+  <text x="68" y="68" font-family="Inter,sans-serif" font-size="9" fill="#1f2228" font-weight="600">qualité a été délivrée au titre</text>
+  <text x="68" y="80" font-family="Inter,sans-serif" font-size="9" fill="#1f2228" font-weight="600">des actions de formation.</text>
+</svg>
